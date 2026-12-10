@@ -24,3 +24,7 @@ app.include_router(tasks_router)
 @app.get("/health", tags=["System"])
 def health_check() -> dict[str, str]:
     return {"status": "ok"}
+
+@app.get("/test", tags=["Test"])
+def test() :
+    return {"test": "test is ok"}
